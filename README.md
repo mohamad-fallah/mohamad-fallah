@@ -1,46 +1,35 @@
 <div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hello-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/hello-light.svg">
+    <img alt="Mohammad Fallah — Software Developer. I like building useful things and learning along the way." src="assets/hello-light.svg" width="800">
+  </picture>
 
-# Mohammad Fallah
-
-**Software Developer · Full-Stack Engineering · Product & Design**
-
-Building software with a focus on simplicity, performance, and the people who use it.
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/mohamad-fallah)
-[![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/Mmdrezafl)
-[![Telegram](https://img.shields.io/badge/Telegram-229ED9?style=flat-square&logo=telegram&logoColor=white)](https://t.me/mmdrezaFL)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:Mfallahfaal@gmail.com)
-
+  [X / Twitter](https://x.com/Mmdrezafl) &nbsp;·&nbsp; [Telegram](https://t.me/mmdrezaFL) &nbsp;·&nbsp; [Email](mailto:Mfallahfaal@gmail.com)
 </div>
 
----
+### A little about me
 
-## About
+I'm Mohammad, a software developer from Iran. I work on web and mobile applications, enjoy exploring new ideas, and learn by building things.
 
-I'm a software developer from Iran working across frontend and backend development, with an interest in mobile applications, artificial intelligence, and digital product design.
+I'm interested in **frontend & backend development**, **mobile apps**, **AI & machine learning**, and **product & UI/UX design**.
 
-I care about building useful software with thoughtful architecture, intuitive interfaces, and a focus on performance and privacy.
+Always learning. Happy to collaborate on interesting projects. 🌱
 
-## Areas of focus
+### Small steps, every day
 
-- Full-Stack Web Development
-- Mobile Application Development
-- Applied AI & Machine Learning
-- Software Architecture & Engineering
-- Product Design & Development
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg">
+  <img alt="GitHub activity: contributions and active days over 365 days, plus the 30-day activity trend." src="assets/activity-light.svg" width="800">
+</picture>
 
-## What matters to me
-
-- **Engineering:** understandable architecture, reliable behavior, and performance.
-- **Design:** accessible interfaces, consistent visual systems, and attention to detail.
-- **Product:** solving meaningful problems instead of adding complexity for its own sake.
-- **Privacy:** respecting user data and keeping unnecessary dependencies to a minimum.
-- **Open source:** sharing knowledge and building software that others can inspect and improve.
-
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/garden-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/garden-light.svg">
+  <img alt="GitHub contribution garden: daily contribution heatmap for the past 365 complete days." src="assets/garden-light.svg" width="800">
+</picture>
 
 <div align="center">
-
-<sub>Good software should feel simple, even when the engineering behind it is not.</sub>
-
+  <sub>Made of little experiments, plenty of curiosity, and a few cups of coffee. ☕</sub>
 </div>

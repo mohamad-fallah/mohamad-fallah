@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="288" viewBox="0 0 800 288" role="img" aria-labelledby="title desc">
+<title id="title">GitHub activity</title><desc id="desc">Waiting for first GitHub Actions refresh; no sample statistics are displayed.</desc>
+<style>text{font-family:system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif;} .spark{animation:sparkle 4s ease-in-out infinite;transform-box:fill-box;transform-origin:center;} .blink{animation:blink 6s linear infinite;transform-box:fill-box;transform-origin:center;} @keyframes sparkle{0%,100%{opacity:.45;transform:scale(.8)}50%{opacity:1;transform:scale(1.12)}} @keyframes blink{0%,44%,48%,100%{transform:scaleY(1)}46%{transform:scaleY(.12)}} @media(prefers-reduced-motion:reduce){.spark,.blink{animation:none}}</style>
+<rect x=".5" y=".5" width="799" height="287" rx="17" fill="#f8f7fd" stroke="#ddd9ee"/>
+
+<text x="26" y="31" font-size="19" font-weight="650" text-anchor="start" fill="#252338">little things add up.</text>
+<text x="774" y="31" font-size="11" font-weight="650" text-anchor="end" fill="#7855b4">GITHUB ACTIVITY</text>
+<rect x="25" y="47" width="244" height="64" rx="10" fill="#ffffff" stroke="#ddd9ee"/>
+<text x="40" y="67" font-size="11.5" font-weight="500" text-anchor="start" fill="#625c75">365-day contributions</text>
+<text x="40" y="96" font-size="25" font-weight="650" text-anchor="start" fill="#7855b4">—</text>
+<rect x="278" y="47" width="244" height="64" rx="10" fill="#ffffff" stroke="#ddd9ee"/>
+<text x="293" y="67" font-size="11.5" font-weight="500" text-anchor="start" fill="#625c75">Active days / 365</text>
+<text x="293" y="96" font-size="25" font-weight="650" text-anchor="start" fill="#7855b4">—</text>
+<rect x="531" y="47" width="244" height="64" rx="10" fill="#ffffff" stroke="#ddd9ee"/>
+<text x="546" y="67" font-size="11.5" font-weight="500" text-anchor="start" fill="#625c75">30-day contributions</text>
+<text x="546" y="96" font-size="25" font-weight="650" text-anchor="start" fill="#7855b4">—</text>
+<text x="26" y="135" font-size="13" font-weight="600" text-anchor="start" fill="#252338">Last 30 complete days</text>
+<rect x="25" y="148" width="750" height="98" rx="10" fill="#ffffff" stroke="#ddd9ee"/>
+<text x="400" y="187" font-size="17" font-weight="550" text-anchor="middle" fill="#625c75">Your activity will grow here.</text>
+<text x="400" y="210" font-size="12" font-weight="400" text-anchor="middle" fill="#625c75">Run Profile activity in GitHub Actions to get started.</text>
+<text x="26" y="275" font-size="11" font-weight="400" text-anchor="start" fill="#625c75">GitHub contributions, not a measure of skill.</text>
+<text x="774" y="275" font-size="11" font-weight="400" text-anchor="end" fill="#625c75">Awaiting first refresh</text>
+</svg>
