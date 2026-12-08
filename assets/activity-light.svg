@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="288" viewBox="0 0 800 288" role="img" aria-labelledby="title desc">
-<title id="title">GitHub activity</title><desc id="desc">Waiting for first GitHub Actions refresh; no sample statistics are displayed.</desc>
+<title id="title">GitHub activity</title><desc id="desc">Contribution totals, active days, and a 30-day contribution chart.</desc>
 <style>text{font-family:system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif;} .spark{animation:sparkle 4s ease-in-out infinite;transform-box:fill-box;transform-origin:center;} .blink{animation:blink 6s linear infinite;transform-box:fill-box;transform-origin:center;} @keyframes sparkle{0%,100%{opacity:.45;transform:scale(.8)}50%{opacity:1;transform:scale(1.12)}} @keyframes blink{0%,44%,48%,100%{transform:scaleY(1)}46%{transform:scaleY(.12)}} @media(prefers-reduced-motion:reduce){.spark,.blink{animation:none}}</style>
 <rect x=".5" y=".5" width="799" height="287" rx="17" fill="#f8f7fd" stroke="#ddd9ee"/>
 
@@ -7,17 +7,34 @@
 <text x="774" y="31" font-size="11" font-weight="650" text-anchor="end" fill="#7855b4">GITHUB ACTIVITY</text>
 <rect x="25" y="47" width="244" height="64" rx="10" fill="#ffffff" stroke="#ddd9ee"/>
 <text x="40" y="67" font-size="11.5" font-weight="500" text-anchor="start" fill="#625c75">365-day contributions</text>
-<text x="40" y="96" font-size="25" font-weight="650" text-anchor="start" fill="#7855b4">—</text>
+<text x="40" y="96" font-size="25" font-weight="650" text-anchor="start" fill="#7855b4">4,713</text>
 <rect x="278" y="47" width="244" height="64" rx="10" fill="#ffffff" stroke="#ddd9ee"/>
 <text x="293" y="67" font-size="11.5" font-weight="500" text-anchor="start" fill="#625c75">Active days / 365</text>
-<text x="293" y="96" font-size="25" font-weight="650" text-anchor="start" fill="#7855b4">—</text>
+<text x="293" y="96" font-size="25" font-weight="650" text-anchor="start" fill="#7855b4">127</text>
 <rect x="531" y="47" width="244" height="64" rx="10" fill="#ffffff" stroke="#ddd9ee"/>
 <text x="546" y="67" font-size="11.5" font-weight="500" text-anchor="start" fill="#625c75">30-day contributions</text>
-<text x="546" y="96" font-size="25" font-weight="650" text-anchor="start" fill="#7855b4">—</text>
+<text x="546" y="96" font-size="25" font-weight="650" text-anchor="start" fill="#7855b4">571</text>
 <text x="26" y="135" font-size="13" font-weight="600" text-anchor="start" fill="#252338">Last 30 complete days</text>
-<rect x="25" y="148" width="750" height="98" rx="10" fill="#ffffff" stroke="#ddd9ee"/>
-<text x="400" y="187" font-size="17" font-weight="550" text-anchor="middle" fill="#625c75">Your activity will grow here.</text>
-<text x="400" y="210" font-size="12" font-weight="400" text-anchor="middle" fill="#625c75">Run Profile activity in GitHub Actions to get started.</text>
+<path d="M62 241.00H759" stroke="#e9e5f0" stroke-width="1"/>
+<text x="52" y="245.0" font-size="10" font-weight="400" text-anchor="end" fill="#625c75">0</text>
+<path d="M62 210.67H759" stroke="#e9e5f0" stroke-width="1"/>
+<text x="52" y="214.66666666666666" font-size="10" font-weight="400" text-anchor="end" fill="#625c75">50</text>
+<path d="M62 180.33H759" stroke="#e9e5f0" stroke-width="1"/>
+<text x="52" y="184.33333333333334" font-size="10" font-weight="400" text-anchor="end" fill="#625c75">100</text>
+<path d="M62 150.00H759" stroke="#e9e5f0" stroke-width="1"/>
+<text x="52" y="154.0" font-size="10" font-weight="400" text-anchor="end" fill="#625c75">150</text>
+<polygon points="62,241 62.00,241.00 86.03,241.00 110.07,241.00 134.10,241.00 158.14,241.00 182.17,241.00 206.21,241.00 230.24,241.00 254.28,241.00 278.31,241.00 302.34,241.00 326.38,241.00 350.41,241.00 374.45,241.00 398.48,241.00 422.52,241.00 446.55,177.30 470.59,202.78 494.62,241.00 518.66,241.00 542.69,224.62 566.72,241.00 590.76,224.62 614.79,206.42 638.83,151.82 662.86,224.01 686.90,241.00 710.93,230.08 734.97,197.93 759.00,224.01 759,241" fill="#7855b4" opacity=".12"/>
+<polyline points="62.00,241.00 86.03,241.00 110.07,241.00 134.10,241.00 158.14,241.00 182.17,241.00 206.21,241.00 230.24,241.00 254.28,241.00 278.31,241.00 302.34,241.00 326.38,241.00 350.41,241.00 374.45,241.00 398.48,241.00 422.52,241.00 446.55,177.30 470.59,202.78 494.62,241.00 518.66,241.00 542.69,224.62 566.72,241.00 590.76,224.62 614.79,206.42 638.83,151.82 662.86,224.01 686.90,241.00 710.93,230.08 734.97,197.93 759.00,224.01" fill="none" stroke="#7855b4" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="62.00" cy="241.00" r="3" fill="#7855b4"/>
+<text x="62.0" y="257" font-size="10" font-weight="400" text-anchor="middle" fill="#625c75">Nov 08</text>
+<circle cx="230.24" cy="241.00" r="3" fill="#7855b4"/>
+<text x="230.24137931034483" y="257" font-size="10" font-weight="400" text-anchor="middle" fill="#625c75">Nov 15</text>
+<circle cx="398.48" cy="241.00" r="3" fill="#7855b4"/>
+<text x="398.48275862068965" y="257" font-size="10" font-weight="400" text-anchor="middle" fill="#625c75">Nov 22</text>
+<circle cx="566.72" cy="241.00" r="3" fill="#7855b4"/>
+<text x="566.7241379310344" y="257" font-size="10" font-weight="400" text-anchor="middle" fill="#625c75">Nov 29</text>
+<circle cx="759.00" cy="224.01" r="3" fill="#7855b4"/>
+<text x="759.0" y="257" font-size="10" font-weight="400" text-anchor="middle" fill="#625c75">Dec 07</text>
 <text x="26" y="275" font-size="11" font-weight="400" text-anchor="start" fill="#625c75">GitHub contributions, not a measure of skill.</text>
-<text x="774" y="275" font-size="11" font-weight="400" text-anchor="end" fill="#625c75">Awaiting first refresh</text>
+<text x="774" y="275" font-size="11" font-weight="400" text-anchor="end" fill="#625c75">Through 2026-12-07 UTC</text>
 </svg>
