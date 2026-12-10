@@ -5,9 +5,8 @@
 
 <text x="26" y="32" font-size="19" font-weight="650" text-anchor="start" fill="#edeaf8">contribution garden</text>
 <text x="774" y="32" font-size="11" font-weight="650" text-anchor="end" fill="#8bd7bf">365 DAYS</text>
-<rect x="56.0" y="92.4" width="10" height="10" rx="2.5" fill="#3f365c"><title>2025-12-09: 4 contributions</title></rect>
-<text x="56.0" y="58" font-size="10" font-weight="400" text-anchor="start" fill="#b0a9c5">Dec</text>
 <rect x="56.0" y="105.6" width="10" height="10" rx="2.5" fill="#252735"><title>2025-12-10: 0 contributions</title></rect>
+<text x="56.0" y="58" font-size="10" font-weight="400" text-anchor="start" fill="#b0a9c5">Dec</text>
 <rect x="56.0" y="118.8" width="10" height="10" rx="2.5" fill="#252735"><title>2025-12-11: 0 contributions</title></rect>
 <rect x="56.0" y="132.0" width="10" height="10" rx="2.5" fill="#252735"><title>2025-12-12: 0 contributions</title></rect>
 <rect x="56.0" y="145.2" width="10" height="10" rx="2.5" fill="#252735"><title>2025-12-13: 0 contributions</title></rect>
@@ -383,6 +382,7 @@
 <rect x="742.4" y="66.0" width="10" height="10" rx="2.5" fill="#5c487e"><title>2026-12-06: 71 contributions</title></rect>
 <rect x="742.4" y="79.2" width="10" height="10" rx="2.5" fill="#3f365c"><title>2026-12-07: 28 contributions</title></rect>
 <rect x="742.4" y="92.4" width="10" height="10" rx="2.5" fill="#5c487e"><title>2026-12-08: 64 contributions</title></rect>
+<rect x="742.4" y="105.6" width="10" height="10" rx="2.5" fill="#252735"><title>2026-12-09: 0 contributions</title></rect>
 <text x="48" y="87.2" font-size="9" font-weight="400" text-anchor="end" fill="#b0a9c5">Mon</text>
 <text x="48" y="113.6" font-size="9" font-weight="400" text-anchor="end" fill="#b0a9c5">Wed</text>
 <text x="48" y="140.0" font-size="9" font-weight="400" text-anchor="end" fill="#b0a9c5">Fri</text>
